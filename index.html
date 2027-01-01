@@ -13,16 +13,16 @@
       font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       display: flex;
       justify-content: center;
-      align-items: flex-start;
-      padding: 24px 20px 40px;
+      align-items: center;
+      padding: clamp(56px, 9vh, 96px) 20px clamp(56px, 9vh, 96px);
     }
 
-    .page { width: min(980px, 100%); max-width: 980px; }
+    .page { width: min(940px, 100%); max-width: 940px; }
 
-    header { text-align: center; margin-bottom: 28px; }
+    header { text-align: center; margin-bottom: clamp(48px, 7vh, 72px); }
 
     h1 {
-      font-size: clamp(40px, 6vw, 64px);
+      font-size: clamp(38px, 5.5vw, 60px);
       letter-spacing: 0.04em;
       line-height: 1.2;
       font-weight: 800;
@@ -32,7 +32,7 @@
     .tools {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: clamp(22px, 3vw, 34px);
     }
 
     .tool {
@@ -41,7 +41,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 18px 12px 18px;
+      padding: 26px 14px 24px;
       background: #ffffff;
       border: 1px solid #e6e1d8;
       border-radius: 32px;
@@ -100,7 +100,7 @@
     .tool-name {
       position: relative;
       z-index: 1;
-      margin: 12px 0 0;
+      margin: 16px 0 0;
       font-size: 26px;
       font-weight: 800;
       letter-spacing: 0.02em;
@@ -108,7 +108,7 @@
     }
 
     footer {
-      margin-top: 36px;
+      margin-top: 52px;
       text-align: center;
       color: #a09a91;
       font-size: 15px;
@@ -120,13 +120,13 @@
     }
 
     @media (max-width: 600px) {
-      body { padding: 16px 12px 28px; }
-      .tools { grid-template-columns: repeat(3, 1fr); gap: 10px; }
-      .tool { padding: 10px 6px; border-radius: 20px; }
+      body { padding: 48px 12px 48px; }
+      .tools { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .tool { padding: 16px 6px 14px; border-radius: 20px; }
       .tool-name { font-size: 17px; }
       .icon { width: 100%; max-width: 140px; height: auto; aspect-ratio: 1 / 1; }
       .icon img { width: 88%; height: 88%; }
-      header { margin-bottom: 20px; }
+      header { margin-bottom: 40px; }
       h1 { font-size: 36px; }
     }
   </style>
